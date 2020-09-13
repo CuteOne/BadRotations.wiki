@@ -1,1 +1,1 @@
-Welcome to the BadRotations wiki!
+**Welcome to the BadRotations wiki!**
