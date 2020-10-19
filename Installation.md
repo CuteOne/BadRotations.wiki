@@ -28,3 +28,13 @@
 **5.** To update now simply make sure you have BadRotation selected as the current Repository (⚠️**1**) and that the branch is set to master in case that ever changed (⚠️**2**) and then click on Pull origin (⚠️**3**).
 
 **6.** Enjoy
+
+## How to rename BR:
+
+You can now easily name BR anything you want, though in order to update *especially with GitHub Desktop* these changes will need to be reverted **BEFORE** updating and reapplied afterwards.
+
+**1.** Rename the 'BadRotations' folder located in your Addons to whatever you choose.
+
+**2.** Rename the 'BadRotations.toc' filename to match what you named the folder.
+
+*NO OTHER CHANGES REQUIRED* Do not rename any other folders or files, nor anything else inside of files. BR will still show as BadRotations in the in-game addons list, this is normal and ok!
