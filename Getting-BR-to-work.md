@@ -19,7 +19,6 @@ In order to run BR you MUST have a Lua Unlocker.
 
   - Who to contact? [Luabox Chat](https://chat.luabox.io/)
   
-  - **Special Note**: To get Luabox working with BR you need a patcher program from UCS, see contact details below.
 
 * UCS
 
@@ -28,6 +27,7 @@ In order to run BR you MUST have a Lua Unlocker.
   - How to use? [UCS Guides](https://scriptvirt.com/Guides)
 
   - Who to contact? Fury#4360 on discord. Make sure its him you're adding.
+
 
 * Minibot
 
