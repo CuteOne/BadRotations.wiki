@@ -31,8 +31,8 @@ In order to run BR you MUST have a Lua Unlocker.
 
 * Minibot
 
-  - Get it here [Minibot](https://www.minibot.top/)
+  - Get it here [Minibot](https://www.wowmatric.com/)
 
-  - How to use? [Minibot welcome page](https://www.minibot.top/topic/1/welcome-documentation/3)
+  - How to use? [Minibot welcome page](https://www.minibot.top/topic/1/welcome-documentation/3) -- not updated
 
-  - Who to contact? [Minibot support forum](https://www.minibot.top/topic/29/usage-troubleshooting-support)
+  - Who to contact? [Minibot support forum](https://www.minibot.top/topic/29/usage-troubleshooting-support) -- not updated
