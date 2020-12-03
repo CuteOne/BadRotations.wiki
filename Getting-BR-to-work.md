@@ -29,10 +29,10 @@ In order to run BR you MUST have a Lua Unlocker.
   - Who to contact? Fury#4360 on discord. Make sure its him you're adding.
 
 
-* Minibot
+* WoWMatric
 
-  - Get it here [Minibot](https://www.wowmatric.com/)
+  - Get it here [WowMatric](https://www.wowmatric.com/)
 
-  - How to use? [Minibot welcome page](https://www.minibot.top/topic/1/welcome-documentation/3) -- not updated
+  - How to use? not updated yet
 
-  - Who to contact? [Minibot support forum](https://www.minibot.top/topic/29/usage-troubleshooting-support) -- not updated
+  - Who to contact? WOWMatric#5357 on discord
