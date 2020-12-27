@@ -11,7 +11,7 @@ In order to run BR you MUST have a Lua Unlocker.
   - Who to contact? [EWT support forums](https://ewtwow.com/category/15/bug-report-technical-support) // [EWT Slack](https://ewtwow.com/slack)
  
 
-* Luabox - (Currently not working in Shadowlands)
+* Luabox - (Currently not working in Shadowlands due to Fury#4360's patcher not updated)
 
   - Get it here: [Luabox](https://www.luabox.io/)
 
