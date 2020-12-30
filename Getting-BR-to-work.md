@@ -33,6 +33,6 @@ In order to run BR you MUST have a Lua Unlocker.
 
   - Get it here [WowMatric](https://www.wowmatric.com/)
 
-  - How to use? not updated yet
+  - How to use? [WowMatric](https://www.wowmatric.com/)
 
   - Who to contact? WOWMatric#5357 on discord
