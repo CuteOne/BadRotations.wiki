@@ -2,7 +2,7 @@
 
 In order to run BR you MUST have a Lua Unlocker. 
 
-* EWT
+* EWT (Discontinued)
 
   - Get it here: [EWT](https://ewtwow.com/)
 
