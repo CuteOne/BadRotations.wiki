@@ -6,9 +6,9 @@ In order to run BR you MUST have a Lua Unlocker.
 
   - Get it here [WMB](https://titanwow.selly.store/)
 
-  - How to use? [WMB](https://www.wowmatric.com/)
+  - How to use? [soon™]()
 
-  - Who to contact? WOWMatric#5357 on discord
+  - Who to contact? Soon™
 
 * EWT (Discontinued)
 
