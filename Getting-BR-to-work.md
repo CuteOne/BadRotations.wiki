@@ -4,11 +4,11 @@ In order to run BR you MUST have a Lua Unlocker.
 
 * EWT (Discontinued)
 
-  - Get it here: [EWT](https://ewtwow.com/)
+  - Get it here: Discontinued
 
-  - How to use? [EWT forums](https://ewtwow.com/category/2/general-discussion)
+  - How to use? Discontinued
 
-  - Who to contact? [EWT support forums](https://ewtwow.com/category/15/bug-report-technical-support) // [EWT Slack](https://ewtwow.com/slack)
+  - Who to contact? Discontinued
  
 
 * Luabox - (Currently not working in Shadowlands due to Fury#4360's patcher not updated)
@@ -29,10 +29,10 @@ In order to run BR you MUST have a Lua Unlocker.
   - Who to contact? Fury#4360 on discord. Make sure its him you're adding.
 
 
-* WoWMatric
+* WMB
 
-  - Get it here [WowMatric](https://www.wowmatric.com/)
+  - Get it here [WMB](https://titanwow.selly.store/)
 
-  - How to use? [WowMatric](https://www.wowmatric.com/)
+  - How to use? [WMB](https://www.wowmatric.com/)
 
   - Who to contact? WOWMatric#5357 on discord
