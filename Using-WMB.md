@@ -1,0 +1,19 @@
+# How to use WMB
+
+1.) Go to [Prerequisites](https://github.com/pierre-picard/minibot-wow#get-started) ‼️‼️**Make sure you read through here**‼️‼️
+
+![Prerequisites](https://i.imgur.com/7MtVev5.png)
+
+1.) Go to [Nerdpack](https://nerdpack.xyz) and sign up for an account. Go to your profile on nerdpack and bottom left corner should be a button to create credentials to log in to WMB.
+
+2.) Go to [Mega Folder](https://mega.nz/file/qz53EQjS#wCKQ9Qsmxq2xYYTUHTNb-RKa_ob8ZpuzzZgJ9VYaKC8) and download WMB.zip. Extract it and make sure the file isnt being blocked by any AV program. Start WMB.Launcher.exe and login with your nerdpack generated credentials.
+
+3.) You can buy WMB Credits here [WMB Shop](https://titanwow.selly.store/). If you bought multiple (for 1month sub for example) make sure you put them in like this and copy paste the whole code message, beginning with 5- xxxxxxxx, 5-xxxxxxxxx, 5-xxxxxxxxx etc
+
+4.) After you logged into WMB Launcher you can set up your subscription if you want and then find your Wow.exe in _retail_. 
+
+![WMB Screen](https://i.imgur.com/B0W4gSM.png)
+
+5.) Launch NOW! should launch WMB which takes a couple seconds and then WoW if you enabled it. 
+
+6.) You can bring up the panel with /wmb panel and check the options you want to use. ‼️‼️**If you ONLY want to use BR you don't have to hit Start on the panel.** ‼️‼️
