@@ -1,5 +1,7 @@
 # How to use WMB
 
+## 🔴🔴Keep in mind that there might still be issues transitioning to WMB. Please be a little more patient than usual as we are working hard to resolve all errors and issues as fast as we can. If you encounter an error make sure to go to [Our error form](https://forms.gle/uLYon3xJkVUxVffy7) and describe the issue as best as you can. Thank you 🔴🔴
+
 1.) Go to [Prerequisites](https://github.com/pierre-picard/minibot-wow#get-started) ‼️‼️**Make sure you read through here**‼️‼️
 
 ![Prerequisites](https://i.imgur.com/7MtVev5.png)
