@@ -22,4 +22,4 @@
 
 6.) You can bring up the panel with /wmb panel and check the options you want to use. ‼️‼️**If you ONLY want to use BR you don't have to hit Start on the panel.** ‼️‼️
 
-##☢️☢️☢️ RENAME YOUR BR-FOLDER IN YOUR ADDONS FOLDER AND YOUR BADROTATIONS.TOC INSIDE BR-FOLDER TO SOMETHING ELSE (preferably to some other big addon name that you dont use)☢️☢️☢️
+☢️☢️☢️## RENAME YOUR BR-FOLDER IN YOUR ADDONS FOLDER AND YOUR BADROTATIONS.TOC INSIDE BR-FOLDER TO SOMETHING ELSE (preferably to some other big addon name that you dont use)☢️☢️☢️
