@@ -28,7 +28,7 @@ In order to run BR you MUST have a Lua Unlocker.
   - Who to contact? [Luabox Chat](https://chat.luabox.io/)
   
 
-* UCS - (Currently not working in Shadowlands due to not having the ability to read/write files for settings)
+* UCS -
 
   - Get it here [UCS Shop](https://scriptvirt.com/)
 
