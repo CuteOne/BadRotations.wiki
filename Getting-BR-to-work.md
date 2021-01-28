@@ -8,8 +8,6 @@ In order to run BR you MUST have a Lua Unlocker.
 
   - How to use? [soon™]()
 
-  - Who to contact? Soon™
-
 * EWT (Discontinued)
 
   - Get it here: Discontinued
