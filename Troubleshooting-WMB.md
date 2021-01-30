@@ -22,4 +22,4 @@
 
 ### Make sure you read through this too
 
-[Minibot Github](https://github.com/pierre-picard/minibot-wow#introduction)
+[Minibot Github](https://github.com/pierre-picard/minibot#introduction)
