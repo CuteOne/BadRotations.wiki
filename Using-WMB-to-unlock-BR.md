@@ -12,7 +12,7 @@
 
 2.) Go to [Mega Folder](https://mega.nz/file/n7xV3QCA#39PFNeilda2zDwlidd9jwcRaY6qbOrgu-waT9a3qrDo) and download WMB.zip. Extract it and make sure the file isnt being blocked by any AV program. Start WMB.Launcher.exe and login with your nerdpack generated credentials.
 
-3.) You can buy WMB Credits here [WMB Shop](https://titanwow.selly.store/). If you bought multiple (for 1month sub for example) make sure you put them in like this and copy paste the whole code message, beginning with 5- xxxxxxxx, 5-xxxxxxxxx, 5-xxxxxxxxx etc
+3.) You can buy WMB Credits here [WMB Shop](https://nnnwow.com/). If you bought multiple (for 1month sub for example) make sure you put them in like this and copy paste the whole code message, beginning with 5- xxxxxxxx, 5-xxxxxxxxx, 5-xxxxxxxxx etc
 
 4.) After you logged into WMB Launcher you can set up your subscription if you want and then find your Wow.exe in _retail_. 
 
