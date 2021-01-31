@@ -19,7 +19,3 @@
  - Make sure Memory Integration (a Windows setting) is disabled.
 
  - On some Windows hosts with an EFI BIOS, DeviceGuard or CredentialGuard may be active by default, and interferes with OS level virtualization apps in the same way that Hyper-v does. These features need to be disabled. On Pro versions of Windows you can do this using gpedit.msc (set Local Computer Policy > Computer Configuration > Administrative Templates > System > Device Guard > Turn on Virtualization Based Security to Disabled.
-
-### Make sure you read through this too
-
-[Minibot Github](https://github.com/pierre-picard/minibot#introduction)
