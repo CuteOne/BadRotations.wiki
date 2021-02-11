@@ -6,9 +6,9 @@ In order to run BR you MUST have a Lua Unlocker.
 
   - Get it here [WMB](https://nnnwow.com/)
 
-  - How to use? [Using WMB](https://github.com/CuteOne/BadRotations/wiki/Using-WMB-to-unlock-BR)
+  - How to use? [Using WMB](https://discord.gg/ky2Mek2U4x)
 
-  - Troubleshooting WMB [Troubleshooting WMB](https://github.com/CuteOne/BadRotations/wiki/Troubleshooting-WMB)
+  - Troubleshooting WMB [Troubleshooting WMB](https://discord.gg/ky2Mek2U4x)
 
 * EWT (Discontinued)
 
