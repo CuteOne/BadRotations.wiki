@@ -19,7 +19,7 @@ In order to run BR you MUST have a Lua Unlocker.
   - Who to contact? Discontinued
  
 
-* Luabox - (Currently not working in Shadowlands due to Fury#4360's patcher not updated)
+* Luabox - (Currently in test branch with limited profile support)
 
   - Get it here: [Luabox](https://www.luabox.io/)
 
