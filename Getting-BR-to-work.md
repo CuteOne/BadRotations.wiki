@@ -19,7 +19,7 @@ In order to run BR you MUST have a Lua Unlocker.
   - Who to contact? Discontinued
  
 
-* Luabox - (Currently in test branch with limited profile support)
+* Luabox - 
 
   - Get it here: [Luabox](https://www.luabox.io/)
 
