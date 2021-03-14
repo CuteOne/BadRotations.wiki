@@ -10,13 +10,13 @@ In order to run BR you MUST have a Lua Unlocker.
 
   - Troubleshooting WMB [Troubleshooting WMB](https://discord.gg/ky2Mek2U4x)
 
-* EWT (Discontinued)
+* WoWAdvanced -
 
-  - Get it here: Discontinued
+  - Get it here: [WoWAdvanced Site](https://www.wowadvanced.com/store/category/1-wowadvanced/?ct=1615765370)
 
-  - How to use? Discontinued
+  - How to use? [WoWAdvanced Guides](https://www.wowadvanced.net/home)
 
-  - Who to contact? Discontinued
+  - Who to contact? lolp1#2860 on Discord.
  
 
 * Luabox - 
