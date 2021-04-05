@@ -21,11 +21,11 @@ In order to run BR you MUST have a Lua Unlocker.
 
 * Luabox - 
 
-  - Get it here: [Luabox](https://www.luabox.io/)
+  - Get it here: more info to come
 
-  - How to use? [Luabox Introduction](https://luabox.io/introduction)
+  - How to use? more info to come
 
-  - Who to contact? [Luabox Chat](https://chat.luabox.io/)
+  - Who to contact? more info to come
   
 
 * UCS -
