@@ -4,11 +4,11 @@ In order to run BR you MUST have a Lua Unlocker.
 
 * WMB
 
-  - Get it here [WMB](https://nnnwow.com/)
+  - Get it here: more info to come
 
-  - How to use? [Using WMB](https://discord.gg/ky2Mek2U4x)
+  - How to use? more info to come
 
-  - Troubleshooting WMB [Troubleshooting WMB](https://discord.gg/ky2Mek2U4x)
+  - Troubleshooting WMB more info to come
 
 * WoWAdvanced -
 
