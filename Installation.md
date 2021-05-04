@@ -37,4 +37,6 @@ You can now easily name BR anything you want, though in order to update *especia
 
 **2.** Rename the 'BadRotations.toc' filename to match what you named the folder.
 
+**3.** ⚠️⚠️⚠️⚠️⚠️When you update via Github make sure you delete your old renamed .toc file and rename the new one since Github will always put a new Badrotations.toc in your addon folder.⚠️⚠️⚠️⚠️⚠️
+
 *NO OTHER CHANGES REQUIRED* Do not rename any other folders or files, nor anything else inside of files. BR will still show as BadRotations in the in-game addons list, this is normal and ok!
