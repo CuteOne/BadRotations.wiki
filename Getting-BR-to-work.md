@@ -4,19 +4,19 @@ In order to run BR you MUST have a Lua Unlocker.
 
 * WMB
 
-  - Get it here: more info to come
+  - Get it here: 
 
-  - How to use? more info to come
+  - How to use? 
 
-  - Troubleshooting WMB more info to come
+  - Troubleshooting 
 
 * WoWAdvanced -
 
-  - Get it here: [WoWAdvanced Site](https://www.wowadvanced.com/store/category/1-wowadvanced/?ct=1615765370)
+  - Get it here: 
 
-  - How to use? [WoWAdvanced Guides](https://www.wowadvanced.net/home)
+  - How to use? 
 
-  - Who to contact? lolp1#2860 on Discord.
+  - Who to contact? 
  
 
 * Luabox - 
@@ -30,11 +30,11 @@ In order to run BR you MUST have a Lua Unlocker.
 
 * UCS -
 
-  - Get it here [UCS Shop](https://scriptvirt.com/)
+  - Get it here [UCS Shop]
 
-  - How to use? [UCS Guides](https://scriptvirt.com/Guides)
+  - How to use? [UCS Guides]
 
-  - Who to contact? Fury#4360 on discord. Make sure its him you're adding.
+  - Who to contact? 
 
 
 
