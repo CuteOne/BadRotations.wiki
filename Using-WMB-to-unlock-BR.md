@@ -6,11 +6,11 @@
 
 ![Prerequisites](https://i.imgur.com/7MtVev5.png)
 
-1.) Go to [Nerdpack](https://nerdpack.xyz) and sign up for an account. Go to your profile on nerdpack and bottom left corner should be a button to create credentials to log in to WMB.
+1.) Go to REDACTED and sign up for an account. Go to your profile on nerdpack and bottom left corner should be a button to create credentials to log in to WMB.
 
 ![Nerdpack profile page](https://i.imgur.com/HjOI8lU.png)
 
-2.) Go to [Mega Folder](https://mega.nz/file/n7xV3QCA#39PFNeilda2zDwlidd9jwcRaY6qbOrgu-waT9a3qrDo) and download WMB.zip. Extract it and make sure the file isnt being blocked by any AV program. Start WMB.Launcher.exe and login with your nerdpack generated credentials.
+2.) Go to REDACTED and download WMB.zip. Extract it and make sure the file isnt being blocked by any AV program. Start WMB.Launcher.exe and login with your nerdpack generated credentials.
 
 3.) You can buy WMB Credits here [WMB Shop]. If you bought multiple (for 1month sub for example) make sure you put them in like this and copy paste the whole code message, beginning with 5- xxxxxxxx, 5-xxxxxxxxx, 5-xxxxxxxxx etc
 
