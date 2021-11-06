@@ -2,39 +2,12 @@
 
 In order to run BR you MUST have a Lua Unlocker. 
 
-* WMB
+* MMB
+  - Get it here: [MMB Discord](https://discord.gg/dZRMgXuWvt)
 
-  - Get it here: 
+  - How to use: Read #mamabear-setup then copy the file and place in the location
 
-  - How to use? 
-
-  - Troubleshooting 
-
-* WoWAdvanced -
-
-  - Get it here: 
-
-  - How to use? 
-
-  - Who to contact? 
- 
-
-* Luabox - 
-
-  - Get it here: more info to come
-
-  - How to use? more info to come
-
-  - Who to contact? more info to come
-  
-
-* UCS -
-
-  - Get it here [UCS Shop]
-
-  - How to use? [UCS Guides]
-
-  - Who to contact? 
+  - Troubleshooting: For MMB specific refer to the above link, for BR specific refer to Issues here or BR's Discord.
 
 
 
