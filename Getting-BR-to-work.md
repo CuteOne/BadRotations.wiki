@@ -11,7 +11,7 @@ In order to run BR you MUST have a Lua Unlocker.
 
 * GetGud
   - Get it here: [GetGud Forums](https://forums.getgud.cc/) 
-    NOTE: Need to signup to see the download section, then click [WoW Windows Unlocker] (https://forums.getgud.cc/index.php?/forum/139-wow-windows-unlocker-somtbcretail-orca-botmaster-farmer-only-supported/) link won't work unless logged in. There is also currently up to a 24hr delay in key purchase and receipt. 
+    NOTE: Need to signup to see the download section, then click [WoW Windows Unlocker](https://forums.getgud.cc/index.php?/forum/139-wow-windows-unlocker-somtbcretail-orca-botmaster-farmer-only-supported/) link won't work unless logged in. There is also currently up to a 24hr delay in key purchase and receipt. 
   
   - How to use: Extract to a safe location, edit load.bat and adjust the rundll32 path to the path to loader.dll leaving the ",#1" on the end. Save and launch, fill in at least the License and select the executable path then login. For now this will attempt to auto-login and sign in to a character regardless of if you provided this information or not, pending option to disable
 
