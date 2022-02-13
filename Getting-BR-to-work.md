@@ -2,7 +2,7 @@
 
 In order to run BR you MUST have a Lua Unlocker. 
 
-* MMB
+* MMB - NOTE: This unlocker is not 100% compatible with BR, it works, but there may be issues.
   - Get it here: [MMB Discord](https://discord.gg/dZRMgXuWvt)
 
   - How to use: Read #mamabear-setup then copy the file and place in your BadRotations folder in the Unlockers folder.
@@ -16,6 +16,10 @@ In order to run BR you MUST have a Lua Unlocker.
   - How to use: Extract to a safe location, edit load.bat and adjust the rundll32 path to the path to loader.dll leaving the ",#1" on the end. Save and launch, fill in at least the License and select the executable path then login. For now this will attempt to auto-login and sign in to a character regardless of if you provided this information or not, pending option to disable
 
   - Troubleshooting: For GG specific refer to the Telegram channel [GG Telegram](https://t.me/Get_Gud), for BR specific refer to Issues here or BR's Discord. 
+
+* Daemonic
+  - Get it here: [Daemonic Website](https://www.daemonic.cc/) - Create an account to access the store.
+  - How to use / Troubleshooting: Refer to [Daemonic Wiki](https://daemonic.cc/estore/2022/02/12/how-to-start-using-daemonic-client/), and read product FAQ carefully before purchasing any products.
 
 
 
