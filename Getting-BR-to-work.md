@@ -9,7 +9,7 @@ In order to run BR you MUST have a Lua Unlocker.
 
   - Troubleshooting: For MMB specific refer to the above link, for BR specific refer to Issues here or BR's Discord.
 
-* GetGud
+* GetGud - ENDING SUPPORT SOON
   - Get it here: [GetGud Forums](https://forums.getgud.cc/) 
     NOTE: Need to signup to see the download section, then click [WoW Windows Unlocker](https://forums.getgud.cc/index.php?/forum/139-wow-windows-unlocker-somtbcretail-orca-botmaster-farmer-only-supported/) link won't work unless logged in. There is also currently up to a 24hr delay in key purchase and receipt. 
   
@@ -20,7 +20,7 @@ In order to run BR you MUST have a Lua Unlocker.
 * Daemonic
   - Get it here: [Daemonic Website](https://www.daemonic.cc/) - Create an account to access the store.
   - How to use / Troubleshooting: Refer to [Daemonic Wiki](https://daemonic.cc/estore/2022/02/12/how-to-start-using-daemonic-client/), and read product FAQ carefully before purchasing any products.
-  - Discord: [Daemonic Discord](https://discord.gg/FnHRH3rMC5)
+  - Discord: [Daemonic Discord](https://discord.gg/CqHz8BvgmM)
 
 
 
