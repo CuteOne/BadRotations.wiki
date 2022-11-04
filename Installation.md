@@ -2,11 +2,7 @@
 ## How to install BR manually: 
 **1.** Go to Github and download BR https://github.com/CuteOne/BadRotations (click “Clone or download” in the top right corner and then “download zip”.
 
-**2.** Extract to your Daemonic folder. _MAKE SURE THE FOLDER IS CALLED “BadRotations” and NOT “BadRotations-master”. Rename it. **Also note that the name is case sensitive. Do NOT name it bAdRoTaTiOnS.❗❗**
-
-**3.** Download https://daemonic.cc/downloads/BR-Loader.lua this file and place it where your unlocker exe file is.
-
-![](https://i.imgur.com/xGSLghW.png)
+**2.** Depending on which Unlocker you're using the method of installing BR might differ slightly. Refer to [Getting BR to work](https://github.com/CuteOne/BadRotations/wiki/Getting-BR-to-work) to find out how.
 
 **4.** You’re done. Start WoW and enjoy your flight.
 
