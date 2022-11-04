@@ -4,9 +4,7 @@
 
 **2.** Depending on which Unlocker you're using the method of installing BR might differ slightly. Refer to [Getting BR to work](https://github.com/CuteOne/BadRotations/wiki/Getting-BR-to-work) to find out how.
 
-**4.** You’re done. Start WoW and enjoy your flight.
-
-**5.** Everytime there is an update you need to download and overwrite/extract from Github.
+**3.** Everytime there is an update you need to download and overwrite/extract from Github.
 
 
 ## How to keep BR and the rotations updated in 2 clicks using the far superior GithubDesktop:😍
