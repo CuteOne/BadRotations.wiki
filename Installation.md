@@ -4,7 +4,7 @@
 
 **2.** Extract to your Daemonic folder. _MAKE SURE THE FOLDER IS CALLED “BadRotations” and NOT “BadRotations-master”. Rename it. **Also note that the name is case sensitive. Do NOT name it bAdRoTaTiOnS.❗❗**
 
-**3.** Download http://79.124.78.100/~mgiccc/downloads/BR-Loader.lua this file and place it where your unlocker exe file is.
+**3.** Download https://daemonic.cc/downloads/BR-Loader.lua this file and place it where your unlocker exe file is.
 
 ![](https://i.imgur.com/xGSLghW.png)
 
