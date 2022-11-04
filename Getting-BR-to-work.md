@@ -2,7 +2,18 @@
 
 In order to run BR you MUST have a Lua Unlocker. 
 
-* Daemonic
+* ## Daemonic
   - Get it here: [Daemonic Website](https://www.daemonic.cc/) - Create an account to access the store.
   - How to use / Troubleshooting: Refer to [Daemonic Wiki](https://daemonic.cc/estore/?page_id=474), and read product FAQ carefully before purchasing any products.
   - Discord: [Daemonic Discord](https://discord.gg/CqHz8BvgmM)
+  - `**Installing BR with Daemonic**`
+    1. Once you have downloaded BR (from Github) and Daemonic (from their website), extract them both to the same folder.
+    2. Download [BR-Loader.lua](https://daemonic.cc/downloads/BR-Loader.lua) this file and place it where your unlocker exe file is. You'll end up with a folder looking like this:
+
+       ![](https://i.imgur.com/xGSLghW.png)
+    3. You’re done. Start WoW and enjoy your flight.
+
+* ## Other Unlockers (soon)
+
+
+
