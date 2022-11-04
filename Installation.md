@@ -16,7 +16,7 @@
 
   * a. Click on URL (⚠️**1**)
   * b. Paste the BR Github here (⚠️**2**)
-  * c. Select your Unlocker folder. (⚠️**3**) Make sure you’re not selecting an already existing BR folder. If there is one already delete it.
+  * c. Select your Unlocker folder. Refer to [Getting BR to work](https://github.com/CuteOne/BadRotations/wiki/Getting-BR-to-work) to find how/where exactly. (⚠️**3**) Make sure you’re not selecting an already existing BR folder. If there is one already delete it.
   * d. Click Clone 
 
 ***
