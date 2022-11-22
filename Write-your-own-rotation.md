@@ -48,7 +48,7 @@ We'll go over each part seperately.
 
 3.) I'm going to go over the sample rotation file from top to bottom as you can see in the picture, explaining a little bit about the "sections" of it. Rule of thumb is if you dont want/need the in-depth explanation of something just try and reproduce something similar to other rotations.
 
-##### createToggles part
+## createToggles part
 
 ![](https://i.imgur.com/Kw8Xl04.png)
  As you can see here we just create whichever toggles we want our rotation to have. These toggles can be controlled with macros so put stuff here that you need changed ad-hoc. In general when getting into rotations you probably don't need to create alot of toggles yourself. This example is taken from the sampleRotation file
@@ -59,7 +59,9 @@ We'll go over each part seperately.
 ##### Explanation
 As LUA is read from top to bottom and we want to create a toggle like in .System/UI/Toggles/ToggleFunctions.lua with the following syntax we do:
 
-`function br.ui:createToggle(table,name,col,row)`
+```lua
+function br.ui:createToggle(table,name,col,row)
+``` 
 
 You'll see that the function createToggle expects a table then a name then a column then a row. As we cannot use something that we don't have yet we have to create the table first. This is done by creating a
 
