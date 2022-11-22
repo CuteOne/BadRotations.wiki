@@ -33,6 +33,9 @@ And just some other things to note about coding in general:
     ![camelCase](https://i.imgur.com/NgJJppp.png)
  - While LUA itself is updated every now and then wow is only using LUA 5.1 so you can't use any functions that are not in LUA 5.1. Not really a problem but something to keep in mind.
  - Keep a keen eye on your commas and brackets and make sure you close your statements properly. LUA is very picky about that and will throw errors if you don't.
+
+# Sample Rotation File
+
 # Spells.lua
 ![](https://i.imgur.com/nRByILD.png)
  
@@ -42,4 +45,3 @@ A little more on Spells.lua:
  And finally **each class table** and each **spec table** are subtabled by the type of spell (Is it an ability or a buff or a debuff). Please note that an ability can have IDs in different subtables. E.g. in the example bwlow dancingRuneWeapon is an **ability** that you can cast as Blood but it also gives you a **buff** with a different ID.
 
 ![](https://i.imgur.com/Kt6qxLU.png)
-# Sample Rotation File
