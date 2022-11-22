@@ -87,7 +87,8 @@ The 1,0 as said above is column and row respectively. If you want your own toggl
 Useful tip:
 We can macro toggles. So if you want to toggle the toggle with the number 2 you would use the following macro:
 
-```lua/br toggle rotation 2 
+```lua
+/br toggle rotation 2 
 ```
 
 
