@@ -36,6 +36,57 @@ And just some other things to note about coding in general:
 
 # Sample Rotation File
 
+One of the most important things to understand is how the rotation file is structured and where stuff belongs. We'll go into details later but for now just enjoy my MSpaint masterpiece.
+
+
+We'll go over each part seperately.
+ - [Sample Rotation File](https://github.com/CuteOne/BadRotations/blob/master/Rotations/sample%20rotation.lua)
+
+1.) First thing you should do when creating a rotation is go the class/spec folder copy/paste the sample rotation and rename it. You can call it whatever you like.
+
+2.) Scroll to the bottom of the file and fill in your spec ID (can find it here [Spec IDs](https://wowpedia.fandom.com/wiki/SpecializationID))
+
+3.) I'm going to go over the sample rotation file from top to bottom as you can see in the picture, explaining a little bit about the "sections" of it. Rule of thumb is if you dont want/need the in-depth explanation of something just try and reproduce something similar to other rotations.
+
+##### createToggles part
+
+![](https://i.imgur.com/Kw8Xl04.png)
+ As you can see here we just create whichever toggles we want our rotation to have. These toggles can be controlled with macros so put stuff here that you need changed ad-hoc. In general when getting into rotations you probably don't need to create alot of toggles yourself. This example is taken from the sampleRotation file
+
+<details>
+    <summary>Explanation</summary>
+
+##### Explanation
+As LUA is read from top to bottom and we want to create a toggle like in .System/UI/Toggles/ToggleFunctions.lua with the following syntax we do:
+
+`function br.ui:createToggle(table,name,col,row)`
+
+You'll see that the function createToggle expects a table then a name then a column then a row. As we cannot use something that we don't have yet we have to create the table first. This is done by creating a
+
+`local RotationModes = {},`
+
+
+This creates a table called RotationModes. We fill it with whatever options we want our toggle to have.
+
+`[2] = { mode = "Mult", value = 2 , overlay = "Multiple Target Rotation", tip = "Multiple target rotation used.", highlight = 0, icon = br.player.spell.bladestorm },`
+
+Now we can use this table to create our toggle like so:
+
+`br.ui:createToggle(RotationModes,"Rotation",1,0)`
+
+The 1,0 as said above is column and row respectively. If you want your own toggle button to show up above the other ones you just add it in another row. Be careful here, you can technically "stack" all your toggle buttons if you don't pay attention to these numbers.
+
+Useful tip:
+We can macro toggles. So if you want to toggle the toggle with the number 2 you would use the following macro:
+
+`/br toggle rotation 2 `
+
+
+By the way just as a reminder, the following 2 do exactly the same. As we've said before lua is interpreted from top to bottom and left to right. So the first screenshot is the same as the second one. It's just a matter of preference and keeping it readable.
+![](https://i.imgur.com/5wwFBp0.png)
+![](https://i.imgur.com/o0k2RHK.png)
+</details>
+
 # Spells.lua
 ![](https://i.imgur.com/nRByILD.png)
  
