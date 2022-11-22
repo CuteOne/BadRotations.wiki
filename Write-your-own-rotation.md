@@ -23,7 +23,10 @@ LUA is the language that is used in World of Warcraft. If you want to learn more
 And just some other things to note about coding in general:
 
  - Use spaces in your rotation file when starting out. Make everything you code easy for yourself to understand and read.
- - Use comments to explain what you are doing. This will help you and others understand your rotation better. You can use -- for single line comments and --[[ for multi line comments. Use them extensively
+ - Use comments to explain what you are doing. This will help you and others understand your rotation better. You can use -- for single line comments and --[[ for multi line comments. Use them extensively.
+
+    ![](https://i.imgur.com/M0Tm2rr.png)
+
  - When you write your rotation you can just /reload in game and it will reload your changes. Especially useful when you changed alot of stuff and it broke your rotation and you need to figure out what went wrong.
  - for BR purposes we try to stick to camelCase for variables/functions/spells. This is not a rule but it is a good practice to follow. Means no spaces and the first letter of every word is capitalized. Example: myVariableName
 
