@@ -65,23 +65,30 @@ function br.ui:createToggle(table,name,col,row)
 
 You'll see that the function createToggle expects a table then a name then a column then a row. As we cannot use something that we don't have yet we have to create the table first. This is done by creating a
 
-`local RotationModes = {},`
+```lua
+local RotationModes = {},
+```
 
 
 This creates a table called RotationModes. We fill it with whatever options we want our toggle to have.
 
-`[2] = { mode = "Mult", value = 2 , overlay = "Multiple Target Rotation", tip = "Multiple target rotation used.", highlight = 0, icon = br.player.spell.bladestorm },`
+```lua
+[2] = { mode = "Mult", value = 2 , overlay = "Multiple Target Rotation", tip = "Multiple target rotation used.", highlight = 0, icon = br.player.spell.bladestorm },
+```
 
 Now we can use this table to create our toggle like so:
 
-`br.ui:createToggle(RotationModes,"Rotation",1,0)`
+```lua
+br.ui:createToggle(RotationModes,"Rotation",1,0)
+```
 
 The 1,0 as said above is column and row respectively. If you want your own toggle button to show up above the other ones you just add it in another row. Be careful here, you can technically "stack" all your toggle buttons if you don't pay attention to these numbers.
 
 Useful tip:
 We can macro toggles. So if you want to toggle the toggle with the number 2 you would use the following macro:
 
-`/br toggle rotation 2 `
+```lua/br toggle rotation 2 
+```
 
 
 By the way just as a reminder, the following 2 do exactly the same. As we've said before lua is interpreted from top to bottom and left to right. So the first screenshot is the same as the second one. It's just a matter of preference and keeping it readable.
