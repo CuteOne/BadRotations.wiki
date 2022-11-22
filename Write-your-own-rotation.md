@@ -3,6 +3,10 @@ We're going to go over some basics on how to make your very own rotation and hav
 ## Preparation
 Although technically you can write your whole rotation in Notepad i have some suggestions for you to make your life easier. Get at least Notepad++ or better yet Visual Studio Code. Both are free and have a lot of features that will make your life easier. I will be using Visual Studio Code for this guide. You can download it here: [VS Code Download](https://code.visualstudio.com/download)
 
+It's also strongly recommended to get at least these 2 Addons
+ - [BugSack](https://www.curseforge.com/wow/addons/bugsack)
+ - [Buggrabber](https://www.curseforge.com/wow/addons/bug-grabber)
+
 ## Extensions
 There are some very useful extensions when coding a wow rotation. In Visual Studio Code on the left side you have a menu. Click on the Extensions icon and search for the following extensions: Lua / Lua Auto End / WoW Api. Install them and you're good to go.
 
