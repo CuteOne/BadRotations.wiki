@@ -13,6 +13,15 @@ In order to run BR you MUST have a Lua Unlocker.
        ![](https://i.imgur.com/xGSLghW.png)
     3. You’re done. Start WoW and enjoy your flight.
 
+* ## NoName
+  - Get it here: [NoName Website](https://no-name.site/) - Create an account to access the store.
+  - How to use / Troubleshooting: Refer to NoName's Discord, linked below, for additional information.
+  - Discord: [NoName Discord](https://discord.gg/no-name)
+  - `**Installing BR with NoName**`
+    1. Once you have downloaded BR (from Github) and NoName (from their website), extract them both to the same folder. _MAKE SURE THE FOLDER IS CALLED “BadRotations” and NOT “BadRotations-master”. Rename it. **Also note that the name is case sensitive. Do NOT name it bAdRoTaTiOnS.❗❗**
+    2. Copy _BRLoader.lua from BadRotations/3rd Party Files/NoName and place it the "scripts" folder where your unlocker exe file is. 
+    3. You’re done. Start WoW and enjoy your flight.
+
 * ## Other Unlockers (soon)
 
 
