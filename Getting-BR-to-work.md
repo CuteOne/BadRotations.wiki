@@ -2,7 +2,8 @@
 
 In order to run BR you MUST have a Lua Unlocker. 
 
-* ## Daemonic **Windows Only**
+* ## Daemonic
+  - Platform: Windows
   - Get it here: [Daemonic Website](https://www.daemonic.cc/) - Create an account to access the store.
   - How to use / Troubleshooting: Refer to [Daemonic Wiki](https://daemonic.cc/estore/?page_id=474), and read product FAQ carefully before purchasing any products.
   - Discord: [Daemonic Discord](https://discord.gg/CqHz8BvgmM)
@@ -13,7 +14,8 @@ In order to run BR you MUST have a Lua Unlocker.
        ![](https://i.imgur.com/xGSLghW.png)
     3. You’re done. Start WoW and enjoy your flight.
 
-* ## NoName **Windows Only**
+* ## NoName
+  - Platform: Windows
   - Get it here: [NoName Website](https://no-name.site/) - Create an account to access the store.
   - How to use / Troubleshooting: Refer to NoName's Discord, linked below, for additional information.
   - Discord: There is a discord link from their website after you login.
@@ -24,7 +26,8 @@ In order to run BR you MUST have a Lua Unlocker.
     4. Copy "Media" folder from BadRotations/3rd Party Files and place it in the "AddOns" folder of your WoW installation (IE: Where all the addons are installed).
     5. You’re done. Start WoW and enjoy your flight.
 
-* ## Tinkr **Mac Only**
+* ## Tinkr
+  - Platform: Mac
   - Get it here: [Tinkr Website](https://tinkr.site/) - Create an account to access the store.
   - How to use / Troubleshooting: Refer to Tinkr's Discord, linked below, for additional information.
   - Discord: [Tinkr Discord](https://discord.gg/tinkr)
