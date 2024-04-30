@@ -16,7 +16,7 @@ In order to run BR you MUST have a Lua Unlocker.
 
 * ## NoName
   - Platform: Windows
-  - Get it here: [NoName Website](https://no-name.site/) - Create an account to access the store.
+  - Get it here: [NoName Website](https://nilname.com) - Create an account to access the store.
   - How to use / Troubleshooting: Refer to NoName's Discord, linked below, for additional information.
   - Discord: There is a discord link from their website after you login.
   - `**Installing BR with NoName**`
