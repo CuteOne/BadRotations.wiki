@@ -14,14 +14,14 @@ In order to run BR you MUST have a Lua Unlocker.
        ![](https://i.imgur.com/xGSLghW.png)
     3. You’re done. Start WoW and enjoy your flight.
 
-* ## NoName
+* ## NilName
   - Platform: Windows
-  - Get it here: [NoName Website](https://nilname.com) - Create an account to access the store.
-  - How to use / Troubleshooting: Refer to NoName's Discord, linked below, for additional information.
-  - Discord: There is a discord link from their website after you login.
-  - `**Installing BR with NoName**`
-    1. Once you have downloaded BR (from Github) and NoName (from their website), extract them both to the same folder. _MAKE SURE THE FOLDER IS CALLED “BadRotations” and NOT “BadRotations-master”. Rename it. **Also note that the name is case sensitive. Do NOT name it bAdRoTaTiOnS.❗❗**
-    2. Move the BadRotations folder into a folder called "scripts" INSIDE the folder containing the NoName files.
+  - Get it here: [NilName Website](https://nilname.com) - Create an account to access the store.
+  - How to use / Troubleshooting: Refer to NilName's Discord, linked below, for additional information.
+  - Discord: [NilName Discord](https://discord.gg/GR4qJ2PrWh)
+  - `**Installing BR with NilName**`
+    1. Once you have downloaded BR (from Github) and NilName (from their website), extract them both to the same folder. _MAKE SURE THE FOLDER IS CALLED “BadRotations” and NOT “BadRotations-master”. Rename it. **Also note that the name is case sensitive. Do NOT name it bAdRoTaTiOnS.❗❗**
+    2. Move the BadRotations folder into a folder called "scripts" INSIDE the folder containing the NilName files.
     3. Copy _BRLoader.lua from BadRotations/3rd Party Files/NoName and place it the "scripts" folder where your unlocker exe file is. 
     4. Copy "Media" folder from BadRotations/3rd Party Files and place it in the "AddOns" folder of your WoW installation (IE: Where all the addons are installed).
     5. You’re done. Start WoW and enjoy your flight.
