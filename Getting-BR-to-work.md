@@ -5,7 +5,7 @@ In order to run BR you MUST have a Lua Unlocker.
 * ## Daemonic
   - Platform: Windows
   - Get it here: [Daemonic Website](https://www.daemonic.cc/) - Create an account to access the store.
-  - How to use / Troubleshooting: Refer to [Daemonic Wiki](https://daemonic.cc/estore/?page_id=474), and read product FAQ carefully before purchasing any products.
+  - How to use / Troubleshooting: Refer to [Daemonic FAQ](https://daemonic.cc/estore/faqs/), and read product FAQ carefully before purchasing any products.
   - Discord: [Daemonic Discord](https://discord.gg/CqHz8BvgmM)
   - `**Installing BR with Daemonic**`
     1. Once you have downloaded BR (from Github) and Daemonic (from their website), extract them both to the same folder. _MAKE SURE THE FOLDER IS CALLED “BadRotations” and NOT “BadRotations-master”. Rename it. **Also note that the name is case sensitive. Do NOT name it bAdRoTaTiOnS.❗❗**
