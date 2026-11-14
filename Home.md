@@ -1,8 +1,7 @@
-**Welcome to the BadRotations wiki!**
+**The BadRotations wiki has moved into the repository**, so the instructions always match the code you download.
 
-## Table of Contents:
-1. [Installation](https://github.com/CuteOne/BadRotations/wiki/Installation)
-2. [Getting BR to work](https://github.com/CuteOne/BadRotations/wiki/Getting-BR-to-work)
-3. [Reporting Errors](https://github.com/CuteOne/BadRotations/wiki/Reporting-Errors-Bugs)
-4. [Troubleshooting](https://github.com/CuteOne/BadRotations/wiki/Troubleshooting)
-5. [Writing your own Rotation](https://github.com/CuteOne/BadRotations/wiki/Write-your-own-rotation)
+- Installing and updating BR: [README → Installing](https://github.com/CuteOne/BadRotations#installing)
+- Setting BR up with your unlocker: [3rd Party Files/README.md](https://github.com/CuteOne/BadRotations/blob/master/3rd%20Party%20Files/README.md)
+- Common problems: [README → Common problems](https://github.com/CuteOne/BadRotations#common-problems)
+- Reporting errors and bugs: [README → Reporting problems](https://github.com/CuteOne/BadRotations#reporting-problems)
+- Writing your own profile: [Rotations/Writing a profile.md](https://github.com/CuteOne/BadRotations/blob/master/Rotations/Writing%20a%20profile.md)
